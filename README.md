@@ -31,8 +31,6 @@ python app.py
 
 - **Se o `app.py` usar servidor web (Flask, FastAPI ou Streamlit):** confira os imports no topo do `app.py` e qual biblioteca aparece em `requirements.txt`:
   - Com **Streamlit**, rode: `streamlit run app.py`
-  - Com **FastAPI / Uvicorn**, rode: `uvicorn app:app --reload`
-  - Com **Flask**, rode `python app.py` (ou `flask --app app run`) e abra o endereço local exibido no terminal.
 - **Pelo atalho no Windows:** dê dois cliques em `Ligar_ego (2).bat` ou `Ego IA.vbs`.
 
 ## Licença
